@@ -1,0 +1,8 @@
+{
+  "reject": [
+    "@ngneat/overview",
+    "clsx",
+    "typescript",
+    "keycloak-js"
+  ]
+}
